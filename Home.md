@@ -1,1 +1,2 @@
-https://nicolelele.itch.io/freeway-prototype-1
+clone: https://nicolelele.itch.io/freeway-clone
+refined: https://nicolelele.itch.io/freeway-refined
